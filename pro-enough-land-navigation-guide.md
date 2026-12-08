@@ -295,7 +295,7 @@ Symbols differ between publishers and between map editions, so always check the 
 - **Declination diagram.** The three norths, and the year the declination applies to. Section 17 explains why that year matters.
 
 > [!CAUTION]
-> **Check the contour interval and units every time you pick up a new map.** A slope that looks gentle on a map with a 20-foot interval is twice as steep on a map with a 40-foot interval and the same spacing, and four times as steep if the interval is 20 meters (about 66 feet).
+> **Check the contour interval and units every time you pick up a new map.** A slope that looks gentle on a map with a 20-foot interval is twice as steep on a map with a 40-foot interval and the same spacing, and more than three times as steep if the interval is 20 meters (about 66 feet).
 
 > **Try It Yourself (10 mins):** On the map you downloaded in §5, find one example each of a trail, an intermittent stream, a building, a spot elevation, and woodland tint. Then list the names of the adjoining maps on the north and east sides.
 
