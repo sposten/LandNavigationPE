@@ -200,7 +200,7 @@ A **topographic map** ("topo") shows the shape of the land with contour lines, p
 Outside the US, look for the national mapping agency: Ordnance Survey in Great Britain (1:25,000 Explorer and 1:50,000 Landranger maps), Natural Resources Canada's topographic maps, and similar agencies across Europe, Australia and New Zealand.
 
 > [!TIP]
-> **Free and good enough.** For a day hike in the US, download the US Topo quadrangle(s) for your area from TopoView as a GeoPDF, print the part you need at 100% scale on letter or legal paper, and put it in a zip bag. Check the trail layer against a current land-agency map, because trails get rerouted and USGS maps don't always keep up. USGS maps are not copyrighted, so you can print and share them freely.
+> **Free and good enough.** For a day hike in the US, download the US Topo quadrangle(s) for your area from TopoView as a GeoPDF, print the part you need at 100% scale on letter or legal paper, and put it in a zip bag. Check the trail layer against a current land-agency map, because trails get rerouted and USGS maps don't always keep up. Most USGS maps are in the public domain, so you can print and share them freely (a few US Topo layers, such as Alaska aerial imagery and some 2010–2016 road data, include commercially licensed content noted in the map margin).
 
 #### What's on a USGS-style topo
 
