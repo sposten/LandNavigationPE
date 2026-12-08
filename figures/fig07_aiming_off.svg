@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="393.84pt" height="213.118577pt" viewBox="0 0 393.84 213.118577" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T20:57:28.717724</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 213.118577 
+L 393.84 213.118577 
+L 393.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 10.949407 30.591495 
+L 12.61581 30.684599 
+L 14.282213 30.799505 
+L 15.948617 30.935307 
+L 17.61502 31.090933 
+L 19.281423 31.265153 
+L 20.947826 31.456592 
+L 22.614229 31.663738 
+L 24.280632 31.884956 
+L 25.947036 32.118498 
+L 27.613439 32.362522 
+L 29.279842 32.615099 
+L 30.946245 32.874236 
+L 32.612648 33.137887 
+L 34.279051 33.403969 
+L 35.945455 33.670382 
+L 37.611858 33.935022 
+L 39.278261 34.1958 
+L 40.944664 34.450655 
+L 42.611067 34.697577 
+L 44.27747 34.934615 
+L 45.943874 35.159898 
+L 47.610277 35.371647 
+L 49.27668 35.568189 
+L 50.943083 35.747974 
+L 52.609486 35.909581 
+L 54.275889 36.051734 
+L 55.942292 36.173311 
+L 57.608696 36.273352 
+L 59.275099 36.351066 
+L 60.941502 36.405841 
+L 62.607905 36.437244 
+L 64.274308 36.445027 
+L 65.940711 36.429128 
+L 67.607115 36.389673 
+L 69.273518 36.326974 
+L 70.939921 36.241525 
+L 72.606324 36.134001 
+L 74.272727 36.005252 
+L 75.93913 35.856293 
+L 77.605534 35.688302 
+L 79.271937 35.502604 
+L 80.93834 35.300666 
+L 82.604743 35.084082 
+L 84.271146 34.854563 
+L 85.937549 34.61392 
+L 87.603953 34.364054 
+L 89.270356 34.106938 
+L 90.936759 33.844603 
+L 92.603162 33.579118 
+L 94.269565 33.312581 
+L 95.935968 33.047097 
+L 97.602372 32.784761 
+L 99.268775 32.527645 
+L 100.935178 32.277779 
+L 102.601581 32.037137 
+L 104.267984 31.807618 
+L 105.934387 31.591034 
+L 107.600791 31.389096 
+L 109.267194 31.203398 
+L 110.933597 31.035406 
+L 112.6 30.886448 
+L 114.266403 30.757698 
+L 115.932806 30.650175 
+L 117.599209 30.564726 
+L 119.265613 30.502026 
+L 120.932016 30.462571 
+L 122.598419 30.446672 
+L 124.264822 30.454455 
+L 125.931225 30.485858 
+L 127.597628 30.540633 
+L 129.264032 30.618348 
+L 130.930435 30.718389 
+L 132.596838 30.839966 
+L 134.263241 30.982119 
+L 135.929644 31.143726 
+L 137.596047 31.32351 
+L 139.262451 31.520053 
+L 140.928854 31.731801 
+L 142.595257 31.957084 
+L 144.26166 32.194122 
+L 145.928063 32.441044 
+L 147.594466 32.6959 
+L 149.26087 32.956678 
+L 150.927273 33.221318 
+L 152.593676 33.487731 
+L 154.260079 33.753813 
+L 155.926482 34.017463 
+L 157.592885 34.2766 
+L 159.259289 34.529178 
+L 160.925692 34.773201 
+L 162.592095 35.006744 
+L 164.258498 35.227962 
+L 165.924901 35.435108 
+L 167.591304 35.626547 
+L 169.257708 35.800767 
+L 170.924111 35.956392 
+L 172.590514 36.092194 
+L 174.256917 36.207101 
+L 175.92332 36.300205 
+" clip-path="url(#p97e9da3337)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <defs>
+     <path id="m25b4c85d20" d="M 0 4.5 
+C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981 
+C 4.025852 2.338109 4.5 1.193414 4.5 0 
+C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981 
+C 2.338109 -4.025852 1.193414 -4.5 0 -4.5 
+C -1.193414 -4.5 -2.338109 -4.025852 -3.181981 -3.181981 
+C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0 
+C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981 
+C -2.338109 4.025852 -1.193414 4.5 0 4.5 
+z
+" style="stroke: #16a34a"/>
+    </defs>
+    <g clip-path="url(#p97e9da3337)">
+     <use xlink:href="#m25b4c85d20" x="93.436364" y="33.44585" style="fill: #16a34a; stroke: #16a34a"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <defs>
+     <path id="m1b3468ba70" d="M -3 3 
+L 3 3 
+L 3 -3 
+L -3 -3 
+z
+" style="stroke: #0f172a; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p97e9da3337)">
+     <use xlink:href="#m1b3468ba70" x="93.436364" y="145.928063" style="fill: #0f172a; stroke: #0f172a; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <path d="M 93.436364 145.928063 
+L 81.614007 33.44585 
+" clip-path="url(#p97e9da3337)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 93.436364 145.928063 
+L 105.258721 33.44585 
+" clip-path="url(#p97e9da3337)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2563eb" x="10.949407" y="24.072332" transform="rotate(-0 10.949407 24.072332)">stream (catching feature)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #16a34a" x="97.185771" y="44.694071" transform="rotate(-0 97.185771 44.694071)">bridge</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #0f172a" x="87.812253" y="144.05336" transform="rotate(-0 87.812253 144.05336)">start</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 93.436364 143.926408 
+Q 93.436364 90.622768 93.436364 38.99618 
+" style="fill: none; stroke: #dc2626; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 91.236364 43.39618 
+L 93.436364 38.99618 
+L 95.636364 43.39618 
+z
+" style="fill: #dc2626; stroke: #dc2626; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(28.132926 166.790461)">Aim straight at it: you hit the</text>
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(10.552692 177.592922)">stream somewhere in the gray cone,</text>
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(28.795973 188.395383)">but which way is the bridge?</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_6">
+    <path d="M 217.91668 30.591495 
+L 219.583083 30.684599 
+L 221.249486 30.799505 
+L 222.915889 30.935307 
+L 224.582292 31.090933 
+L 226.248696 31.265153 
+L 227.915099 31.456592 
+L 229.581502 31.663738 
+L 231.247905 31.884956 
+L 232.914308 32.118498 
+L 234.580711 32.362522 
+L 236.247115 32.615099 
+L 237.913518 32.874236 
+L 239.579921 33.137887 
+L 241.246324 33.403969 
+L 242.912727 33.670382 
+L 244.57913 33.935022 
+L 246.245534 34.1958 
+L 247.911937 34.450655 
+L 249.57834 34.697577 
+L 251.244743 34.934615 
+L 252.911146 35.159898 
+L 254.577549 35.371647 
+L 256.243953 35.568189 
+L 257.910356 35.747974 
+L 259.576759 35.909581 
+L 261.243162 36.051734 
+L 262.909565 36.173311 
+L 264.575968 36.273352 
+L 266.242372 36.351066 
+L 267.908775 36.405841 
+L 269.575178 36.437244 
+L 271.241581 36.445027 
+L 272.907984 36.429128 
+L 274.574387 36.389673 
+L 276.240791 36.326974 
+L 277.907194 36.241525 
+L 279.573597 36.134001 
+L 281.24 36.005252 
+L 282.906403 35.856293 
+L 284.572806 35.688302 
+L 286.239209 35.502604 
+L 287.905613 35.300666 
+L 289.572016 35.084082 
+L 291.238419 34.854563 
+L 292.904822 34.61392 
+L 294.571225 34.364054 
+L 296.237628 34.106938 
+L 297.904032 33.844603 
+L 299.570435 33.579118 
+L 301.236838 33.312581 
+L 302.903241 33.047097 
+L 304.569644 32.784761 
+L 306.236047 32.527645 
+L 307.902451 32.277779 
+L 309.568854 32.037137 
+L 311.235257 31.807618 
+L 312.90166 31.591034 
+L 314.568063 31.389096 
+L 316.234466 31.203398 
+L 317.90087 31.035406 
+L 319.567273 30.886448 
+L 321.233676 30.757698 
+L 322.900079 30.650175 
+L 324.566482 30.564726 
+L 326.232885 30.502026 
+L 327.899289 30.462571 
+L 329.565692 30.446672 
+L 331.232095 30.454455 
+L 332.898498 30.485858 
+L 334.564901 30.540633 
+L 336.231304 30.618348 
+L 337.897708 30.718389 
+L 339.564111 30.839966 
+L 341.230514 30.982119 
+L 342.896917 31.143726 
+L 344.56332 31.32351 
+L 346.229723 31.520053 
+L 347.896126 31.731801 
+L 349.56253 31.957084 
+L 351.228933 32.194122 
+L 352.895336 32.441044 
+L 354.561739 32.6959 
+L 356.228142 32.956678 
+L 357.894545 33.221318 
+L 359.560949 33.487731 
+L 361.227352 33.753813 
+L 362.893755 34.017463 
+L 364.560158 34.2766 
+L 366.226561 34.529178 
+L 367.892964 34.773201 
+L 369.559368 35.006744 
+L 371.225771 35.227962 
+L 372.892174 35.435108 
+L 374.558577 35.626547 
+L 376.22498 35.800767 
+L 377.891383 35.956392 
+L 379.557787 36.092194 
+L 381.22419 36.207101 
+L 382.890593 36.300205 
+" clip-path="url(#p642b77d69a)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <g clip-path="url(#p642b77d69a)">
+     <use xlink:href="#m25b4c85d20" x="300.403636" y="33.44585" style="fill: #16a34a; stroke: #16a34a"/>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <g clip-path="url(#p642b77d69a)">
+     <use xlink:href="#m1b3468ba70" x="300.403636" y="145.928063" style="fill: #0f172a; stroke: #0f172a; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path d="M 300.403636 145.928063 
+L 263.85595 33.44585 
+" clip-path="url(#p642b77d69a)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 300.403636 145.928063 
+L 288.581279 33.44585 
+" clip-path="url(#p642b77d69a)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #94a3b8"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2563eb" x="217.91668" y="24.072332" transform="rotate(-0 217.91668 24.072332)">stream (catching feature)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #16a34a" x="304.153043" y="44.694071" transform="rotate(-0 304.153043 44.694071)">bridge</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #0f172a" x="294.779526" y="144.05336" transform="rotate(-0 294.779526 144.05336)">start</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 299.981175 143.973664 
+Q 288.449071 90.623621 277.271295 38.91277 
+" style="fill: none; stroke: #dc2626; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 276.050588 43.678258 
+L 277.271295 38.91277 
+L 280.351261 42.748628 
+z
+" style="fill: #dc2626; stroke: #dc2626; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 278.49795 33.44585 
+Q 286.576519 33.44585 292.978037 33.44585 
+" style="fill: none; stroke: #dc2626; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 288.578037 31.24585 
+L 292.978037 33.44585 
+L 288.578037 35.64585 
+z
+" style="fill: #dc2626; stroke: #dc2626; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #dc2626" x="272.745397" y="16.573518" transform="rotate(-0 272.745397 16.573518)">turn right</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(231.174652 166.790461)">Aim off deliberately to the left:</text>
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(220.790902 177.592922)">when you hit the stream, you know</text>
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(241.194886 188.395383)">the bridge is to your right.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p97e9da3337">
+   <rect x="7.2" y="7.2" width="172.472727" height="198.718577"/>
+  </clipPath>
+  <clipPath id="p642b77d69a">
+   <rect x="214.167273" y="7.2" width="172.472727" height="198.718577"/>
+  </clipPath>
+ </defs>
+</svg>

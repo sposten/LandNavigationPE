@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="393.84pt" height="196.274708pt" viewBox="0 0 393.84 196.274708" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T20:57:28.685557</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 196.274708 
+L 393.84 196.274708 
+L 393.84 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 93.436364 172.90539 
+L 93.436364 65.109935 
+" clip-path="url(#pfe994dcead)" style="fill: none; stroke: #0f172a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 93.436364 58.642208 
+" clip-path="url(#pfe994dcead)" style="fill: none; stroke: #0f172a; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mf776108213" d="M 0 -6 
+L -1.347084 -1.854102 
+L -5.706339 -1.854102 
+L -2.179628 0.708204 
+L -3.526712 4.854102 
+L -0 2.291796 
+L 3.526712 4.854102 
+L 2.179628 0.708204 
+L 5.706339 -1.854102 
+L 1.347084 -1.854102 
+z
+" style="stroke: #0f172a; stroke-linejoin: bevel"/>
+    </defs>
+    <g clip-path="url(#pfe994dcead)">
+     <use xlink:href="#mf776108213" x="93.436364" y="58.642208" style="fill: #0f172a; stroke: #0f172a; stroke-linejoin: bevel"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <path d="M 93.436364 108.228117 
+L 93.864538 108.229534 
+L 94.292693 108.233786 
+L 94.720811 108.240872 
+L 95.148873 108.250793 
+L 95.57686 108.263547 
+L 96.004753 108.279134 
+L 96.432533 108.297553 
+L 96.860182 108.318804 
+L 97.287681 108.342885 
+L 97.715011 108.369797 
+L 98.142153 108.399536 
+L 98.56909 108.432103 
+L 98.995801 108.467495 
+L 99.422269 108.505712 
+L 99.848474 108.54675 
+L 100.274399 108.59061 
+L 100.700023 108.637288 
+L 101.12533 108.686783 
+L 101.550299 108.739093 
+L 101.974913 108.794215 
+L 102.399152 108.852146 
+L 102.822999 108.912885 
+L 103.246434 108.976428 
+L 103.66944 109.042773 
+L 104.091996 109.111918 
+L 104.514086 109.183858 
+L 104.935691 109.25859 
+L 105.356791 109.336112 
+L 105.777369 109.416421 
+" clip-path="url(#pfe994dcead)" style="fill: none; stroke: #dc2626; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="97.748182" y="51.635503" transform="rotate(-0 97.748182 51.635503)">TN (true north)</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 93.817375 170.945256 
+Q 103.720367 119.998777 113.28203 70.808286 
+" style="fill: none; stroke: #dc2626; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 110.282891 74.707666 
+L 113.28203 70.808286 
+L 114.60205 75.547226 
+z
+" style="fill: #dc2626; stroke: #dc2626; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #dc2626" x="117.213801" y="80.564873" transform="rotate(-0 117.213801 80.564873)">MN</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #dc2626" x="102.846879" y="103.160919" transform="rotate(-0 102.846879 103.160919)">11°</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f172a" x="93.436364" y="183.684935" transform="rotate(-0 93.436364 183.684935)">compass = map − 11°</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(55.46902 15.369443)">East declination</text>
+    <text style="font-size: 9.5px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(36.365114 26.771299)">(western US, e.g. 11° E)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_4">
+    <path d="M 300.403636 172.90539 
+L 300.403636 65.109935 
+" clip-path="url(#p7f457f89b9)" style="fill: none; stroke: #0f172a; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 300.403636 58.642208 
+" clip-path="url(#p7f457f89b9)" style="fill: none; stroke: #0f172a; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p7f457f89b9)">
+     <use xlink:href="#mf776108213" x="300.403636" y="58.642208" style="fill: #0f172a; stroke: #0f172a; stroke-linejoin: bevel"/>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <path d="M 300.403636 108.228117 
+L 299.897614 108.230097 
+L 299.391622 108.236035 
+L 298.885692 108.245932 
+L 298.379855 108.259787 
+L 297.874142 108.2776 
+L 297.368584 108.299368 
+L 296.863212 108.325091 
+L 296.358056 108.354767 
+L 295.853148 108.388395 
+L 295.348519 108.425971 
+L 294.844199 108.467495 
+L 294.340219 108.512963 
+L 293.836611 108.562373 
+L 293.333404 108.615722 
+L 292.83063 108.673005 
+L 292.32832 108.734221 
+L 291.826504 108.799365 
+L 291.325213 108.868433 
+L 290.824478 108.941421 
+L 290.32433 109.018324 
+L 289.824798 109.099138 
+L 289.325914 109.183858 
+L 288.827708 109.272478 
+L 288.33021 109.364993 
+L 287.833452 109.461398 
+L 287.337463 109.561687 
+L 286.842273 109.665853 
+L 286.347914 109.77389 
+L 285.854416 109.885791 
+" clip-path="url(#p7f457f89b9)" style="fill: none; stroke: #dc2626; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0f172a" x="304.715455" y="51.635503" transform="rotate(-0 304.715455 51.635503)">TN (true north)</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 299.954449 170.959747 
+Q 288.279483 120.389913 277.006922 71.563085 
+" style="fill: none; stroke: #dc2626; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 275.853092 76.345206 
+L 277.006922 71.563085 
+L 280.140321 75.355421 
+z
+" style="fill: #dc2626; stroke: #dc2626; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #dc2626" x="272.853831" y="81.347158" transform="rotate(-0 272.853831 81.347158)">MN</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #dc2626" x="289.776935" y="103.288745" transform="rotate(-0 289.776935 103.288745)">13°</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f172a" x="300.403636" y="183.684935" transform="rotate(-0 300.403636 183.684935)">compass = map + 13°</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(261.007582 15.369443)">West declination</text>
+    <text style="font-size: 9.5px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; fill: #0f172a" transform="translate(242.61098 26.771299)">(eastern US, e.g. 13° W)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfe994dcead">
+   <rect x="7.2" y="32.771299" width="172.472727" height="156.303409"/>
+  </clipPath>
+  <clipPath id="p7f457f89b9">
+   <rect x="214.167273" y="32.771299" width="172.472727" height="156.303409"/>
+  </clipPath>
+ </defs>
+</svg>
