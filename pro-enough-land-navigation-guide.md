@@ -234,7 +234,7 @@ The confusing part is the vocabulary. A **large-scale** map shows a *small* area
 
 | Scale | 1 cm on the map = | 1 inch on the map = | 1 km on the ground = | 1 mile on the ground = |
 |---|---|---|---|---|
-| 1:10,000 | 100 m | 833 ft | 10 cm | 16.1 cm |
+| 1:10,000 | 100 m | 833 ft | 10 cm | 6.34 in |
 | 1:24,000 | 240 m | 2,000 ft | 4.17 cm | 2.64 in |
 | 1:25,000 | 250 m | 2,083 ft | 4 cm | 2.53 in |
 | 1:50,000 | 500 m | 4,167 ft | 2 cm | 1.27 in |
