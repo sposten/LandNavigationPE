@@ -1739,9 +1739,10 @@ Teach children the simple version, from the **Hug-a-Tree** program that search-a
 - **NWCG (National Wildfire Coordinating Group):** the body that sets training standards for US wildland firefighters, including map and compass material.
 
 ### O
-- **Orienteering USA:** the national governing body for orienteering in the US; its site lists local clubs.
 - **Offline map:** map data downloaded to a device so it displays without a network connection.
+- **One-in-sixty (1-in-60) rule:** a rule of thumb that a 1° bearing error puts you off line by about 1 unit for every 60 units traveled (roughly 17 m per km).
 - **Orienteering:** a sport of navigating between control points with a map and compass.
+- **Orienteering USA:** the national governing body for orienteering in the US; its site lists local clubs.
 - **Orienting arrow:** the arrow in the floor of the compass housing that turns with the bezel.
 - **Orienting lines:** parallel lines in the compass housing, aligned with the map's north–south lines when measuring bearings.
 - **Orienting the map:** turning the map so its north points to true north on the ground.
