@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T20:57:28.697303</dc:date>
+    <dc:date>2026-12-08T00:53:45.739635</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -32,13 +32,13 @@ z
    <g id="line2d_1">
     <path d="M 83.994667 181.733333 
 L 83.994667 42.106667 
-" clip-path="url(#padfb1ee2a8)" style="fill: none; stroke: #0f172a; stroke-width: 1.4; stroke-linecap: square"/>
+" clip-path="url(#pe57cabed47)" style="fill: none; stroke: #0f172a; stroke-width: 1.4; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 83.994667 33.729067 
-" clip-path="url(#padfb1ee2a8)" style="fill: none; stroke: #0f172a; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pe57cabed47)" style="fill: none; stroke: #0f172a; stroke-width: 1.5; stroke-linecap: square"/>
     <defs>
-     <path id="m89181968b5" d="M 0 -5.5 
+     <path id="m86942ea8d4" d="M 0 -5.5 
 L -1.234827 -1.699593 
 L -5.230811 -1.699593 
 L -1.997992 0.649187 
@@ -51,14 +51,14 @@ L 1.234827 -1.699593
 z
 " style="stroke: #0f172a; stroke-linejoin: bevel"/>
     </defs>
-    <g clip-path="url(#padfb1ee2a8)">
-     <use xlink:href="#m89181968b5" x="83.994667" y="33.729067" style="fill: #0f172a; stroke: #0f172a; stroke-linejoin: bevel"/>
+    <g clip-path="url(#pe57cabed47)">
+     <use xlink:href="#m86942ea8d4" x="83.994667" y="33.729067" style="fill: #0f172a; stroke: #0f172a; stroke-linejoin: bevel"/>
     </g>
    </g>
    <g id="line2d_3">
     <path d="M 83.994667 181.733333 
 L 83.750972 42.106879 
-" clip-path="url(#padfb1ee2a8)" style="fill: none; stroke: #2563eb; stroke-width: 1.2; stroke-linecap: square"/>
+" clip-path="url(#pe57cabed47)" style="fill: none; stroke: #2563eb; stroke-width: 1.2; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <text style="font-size: 10px; font-family: Helvetica, Arial, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #2563eb" x="78.165906" y="45.597546" transform="rotate(-0 78.165906 45.597546)">GN</text>
@@ -92,7 +92,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="padfb1ee2a8">
+  <clipPath id="pe57cabed47">
    <rect x="7.2" y="7.2" width="167.552" height="188.496"/>
   </clipPath>
  </defs>

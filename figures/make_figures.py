@@ -407,7 +407,7 @@ def fig_compass():
     ax.plot([0, 0], [cy + R + 0.38, cy + R + 0.65], color=INK, lw=2.0)
     # declination scale marks inside housing near south
     for k in range(-3, 4):
-        a = math.radians(-90 + k * 6 - housing_rot)
+        a = math.radians(-90 + k * 6 + housing_rot)  # centred on the rotated housing's S
         ax.plot([1.2 * math.cos(a), 1.35 * math.cos(a)], [cy + 1.2 * math.sin(a), cy + 1.35 * math.sin(a)], color=INK, lw=0.6)
     # lanyard hole
     ax.add_patch(Circle((0, -5.25), 0.18, facecolor="white", edgecolor=INK))
@@ -421,7 +421,7 @@ def fig_compass():
     call((0.55, cy + 0.25), (3.2, 1.2), "4 Orienting arrow (red outline,\n   turns with the bezel)")
     call((0.75, cy - 0.6), (3.2, -0.4), "5 Orienting lines")
     call((-0.9, cy + 1.0), (-2.9, 4.3), "6 Magnetic needle\n(red end points\nto magnetic north)", ha="right")
-    call((-0.8, cy - 1.25), (-2.9, -1.6), "7 Declination scale", ha="right")
+    call((1.27 * math.cos(math.radians(-50)), cy + 1.27 * math.sin(math.radians(-50))), (3.2, -1.3), "7 Declination scale")
     call((-2.2, 2.0), (-2.9, 2.0), "8 Ruler / map scale", ha="right")
     call((-1.0, -4.6), (-2.9, -4.4), "9 Romer (grid\nreference) scale", ha="right")
     call((1.1, -4.4), (3.2, -3.4), "10 Magnifier")
@@ -653,26 +653,28 @@ def fig_polaris():
     ax.set_facecolor("#0f172a")
     ax.set_aspect("equal")
     # schematic positions (not to exact scale)
-    dipper = {"Dubhe": (2.0, 2.6), "Merak": (2.15, 1.55), "Phecda": (3.35, 1.45), "Megrez": (3.45, 2.3),
-              "Alioth": (4.5, 2.55), "Mizar": (5.4, 2.85), "Alkaid": (6.4, 2.6)}
+    # as seen facing north with the Dipper below Polaris: handle to the left (west),
+    # pointer stars Merak and Dubhe on the right end of the bowl
+    dipper = {"Dubhe": (5.0, 2.6), "Merak": (4.85, 1.55), "Phecda": (3.65, 1.45), "Megrez": (3.55, 2.3),
+              "Alioth": (2.5, 2.55), "Mizar": (1.6, 2.85), "Alkaid": (0.6, 2.6)}
     order = ["Dubhe", "Merak", "Phecda", "Megrez", "Dubhe", "Megrez", "Alioth", "Mizar", "Alkaid"]
     xs, ys = zip(*[dipper[k] for k in order])
     ax.plot(xs, ys, color="#64748b", lw=0.8)
     for k, (x, y) in dipper.items():
         ax.plot(x, y, "o", color="white", ms=5)
-    ax.text(2.25, 1.35, "Merak", color="white", fontsize=9)
-    ax.text(2.15, 2.75, "Dubhe", color="white", fontsize=9)
-    ax.text(4.2, 1.6, "Big Dipper", color="#cbd5e1", fontsize=10)
+    ax.text(5.05, 1.35, "Merak", color="white", fontsize=9)
+    ax.text(5.25, 2.6, "Dubhe", color="white", fontsize=9, va="center")
+    ax.text(1.4, 1.6, "Big Dipper", color="#cbd5e1", fontsize=10)
     mx, my = dipper["Merak"]
     dx, dy = dipper["Dubhe"]
     vx, vy = dx - mx, dy - my
-    px, py = mx + 5.0 * vx, my + 5.0 * vy
+    px, py = dx + 5.0 * vx, dy + 5.0 * vy  # about 5 gaps past Dubhe
     ax.plot([dx, px], [dy, py], color="#facc15", lw=1, ls="--")
     ax.plot(px, py, "*", color="#facc15", ms=14)
-    ax.text(px + 0.2, py, "Polaris", color="#facc15", fontsize=11, fontweight="bold", va="center")
-    ax.text(dx + 0.55 * 5 * vx * 0.5 + 0.15, dy + 2.4, "about 5 times the\nMerak–Dubhe gap", color="#facc15", fontsize=9)
+    ax.text(px - 0.3, py, "Polaris", color="#facc15", fontsize=11, fontweight="bold", va="center", ha="right")
+    ax.text(dx + 2.5 * vx - 0.2, dy + 2.5 * vy, "about 5 times the\nMerak–Dubhe gap", color="#facc15", fontsize=9, ha="right", va="center")
     ax.annotate("", xy=(px, -0.4), xytext=(px, py - 0.4), arrowprops=dict(arrowstyle="-|>", color="white", lw=1))
-    ax.text(px + 0.12, -0.25, "straight down: true north\n(within about 1°)", color="white", fontsize=9)
+    ax.text(px - 0.12, -0.25, "straight down: true north\n(within about 1°)", color="white", fontsize=9, ha="right")
     ax.plot([-1, 8], [-0.5, -0.5], color="#475569", lw=2)
     ax.set_xlim(-0.5, 7.4)
     ax.set_ylim(-0.8, py + 0.8)
