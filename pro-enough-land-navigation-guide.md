@@ -752,7 +752,7 @@ Compasses with **adjustable declination** let you rotate the orienting arrow rel
 - You take bearings from the map and follow them **directly**, with no arithmetic.
 - You orient the map by simply putting red in the shed with the baseplate along a north line.
 
-Check the setting at home before each trip to a new area: a compass left at Seattle's 15° E is 27° wrong in Maine.
+Check the setting at home before each trip to a new area: a compass left at Seattle's 15° E is about 30° wrong in Maine.
 
 #### Using the declination diagram on the map
 
