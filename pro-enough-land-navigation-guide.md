@@ -112,7 +112,7 @@ Navigation gear is cheap, and more of it doesn't make you better. Here's what ac
 | **Baseplate compass** | Clear baseplate, rotating bezel marked in 2° steps, liquid-filled housing; adjustable declination is a big plus | \$20 to \$60 | Avoid button compasses and toy compasses; they're for decoration. |
 | **Phone** | The one you have, with a topo app and *downloaded* offline maps | You own it | Treat it as a precision tool, not your only tool. |
 | **Power** | A small power bank and the right cable | \$20 to \$40 | Keep both warm in cold weather (inside pocket). |
-| **Watch or phone clock** | Anything that tells time | | Time is a distance tool (§21, §24). |
+| **Watch or phone clock** | Anything that tells time | | Time is a distance tool (§20, §24). |
 | **Pencil and notes** | Pencil, small notebook or a card with your leg plan | A few dollars | Pencils write in the rain; pens often don't. |
 | **Whistle** | A loud pealess plastic whistle | Under \$10 | Three blasts is the widely taught signal for help; carries farther than shouting. |
 | **Headlamp** | With fresh or charged batteries | \$20 to \$50 | Late finishes are the most common reason a day hike gets hard. |
